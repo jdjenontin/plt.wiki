@@ -2,7 +2,7 @@
 
 [![Actions Status](https://github.com/cbares/plt/workflows/PLT%20build/badge.svg)](https://github.com/cbares/plt/actions)
 
-![RIsk](rapport/risk.jpg)
+![Risk image](https://github.com/jdjenontin/plt/blob/master/rapport/risk.jpg)
 
 ## Equipe 
 
